@@ -103,4 +103,4 @@ All of these are checked by `tests/test_benchmark.py`.
 - No Tally-compatible export and no e-invoice format.
 - Partial dispatch and sales returns (other than full invoice cancellation) are not supported.
 - The WhatsApp and email share links open a prepared message; the PDF link works for the receiver only when the app is hosted, since the PDF needs a login.
-- No hosted link; the app runs locally with the commands above.
+- The hosted demo runs on Render's free plan, so it sleeps when idle (the first load can take about 50 seconds) and its data resets on every restart.
