@@ -1,3 +1,4 @@
+
 {% extends "base.html" %}
 {% block content %}
 <div class="login-split">
@@ -16,32 +17,44 @@
     <div class="login-form-side">
         <h2 class="welcome">Welcome Back!</h2>
         <p class="sub">Sign in to continue to {{ app_name }}</p>
+
         <form method="post">
             <label for="username">Email ID</label>
-            <input type="text" name="username" id="username" placeholder="Enter your email ID" required autofocus>
+            <input type="text" name="username" id="username"
+                   placeholder="Enter your email ID"
+                   required autofocus>
 
             <label for="pw">Password</label>
             <div class="pw-wrap">
-                <input type="password" name="password" id="pw" placeholder="Enter your password" required>
+                <input type="password" name="password" id="pw"
+                       placeholder="Enter your password" required>
                 <button type="button" class="toggle-pw"
-                        onclick="var p=document.getElementById('pw'); var s=(p.type==='password'); p.type=s?'text':'password'; this.textContent=s?'Hide':'Show';">Show</button>
+                    onclick="var p=document.getElementById('pw'); var s=(p.type==='password'); p.type=s?'text':'password'; this.textContent=s?'Hide':'Show';">
+                    Show
+                </button>
             </div>
 
-            <label for="role">Role</label>
+            <label for="role">Select Role</label>
             <select name="role" id="role" required>
                 <option value="" disabled selected>Select your role</option>
-                <option value="owner">Owner</option>
-                <option value="admin">Admin</option>
                 <option value="salesman">Salesman</option>
-                <option value="production">Production Supervisor</option>
-                <option value="accountant">Accountant / Auditor</option>
+                <option value="admin">Admin</option>
+                <option value="production">Production</option>
+                <option value="accountant">Accountant</option>
+                <option value="owner">Owner</option>
             </select>
 
             <div class="login-options">
-                <label class="remember"><input type="checkbox" name="remember" value="1"> Remember me</label>
+                <label class="remember">
+                    <input type="checkbox" name="remember" value="1">
+                    Remember me
+                </label>
                 <a href="#forgot">Forgot password?</a>
             </div>
-            <p class="forgot-note" id="forgot">Please contact your Admin to reset your password.</p>
+
+            <p class="forgot-note" id="forgot">
+                Please contact your Admin to reset your password.
+            </p>
 
             <button type="submit">Sign In</button>
         </form>
