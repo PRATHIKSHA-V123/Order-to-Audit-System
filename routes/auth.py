@@ -35,6 +35,7 @@ def login():
     if request.method == "POST":
         username = request.form["username"].strip().lower()
         password = request.form["password"]
+        role = request.form.get("role", "")
         remember = request.form.get("remember") == "1"
 
         conn = get_connection()
@@ -44,6 +45,9 @@ def login():
         conn.close()
 
         if user and check_password_hash(user["password_hash"], password):
+            if role != user["role"]:
+                flash("This email ID does not belong to the selected role", "error")
+                return render_template("login.html")
             session.clear()
             session["user_id"] = user["id"]
             session["full_name"] = user["full_name"]

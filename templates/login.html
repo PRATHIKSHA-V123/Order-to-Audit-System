@@ -27,6 +27,16 @@
                         onclick="var p=document.getElementById('pw'); var s=(p.type==='password'); p.type=s?'text':'password'; this.textContent=s?'Hide':'Show';">Show</button>
             </div>
 
+            <label for="role">Role</label>
+            <select name="role" id="role" required>
+                <option value="" disabled selected>Select your role</option>
+                <option value="owner">Owner</option>
+                <option value="admin">Admin</option>
+                <option value="salesman">Salesman</option>
+                <option value="production">Production Supervisor</option>
+                <option value="accountant">Accountant / Auditor</option>
+            </select>
+
             <div class="login-options">
                 <label class="remember"><input type="checkbox" name="remember" value="1"> Remember me</label>
                 <a href="#forgot">Forgot password?</a>

@@ -95,7 +95,7 @@ All of these are checked by `tests/test_benchmark.py`.
 - Quantities are stored in base units (g, ml, pieces) and money in paise (whole numbers), so nothing drifts through rounding.
 - Production runs are not edited after saving. A correction is a new entry, so the ledger stays complete.
 - The Email ID on the login page is stored in the `username` column.
-
+- Sweets are sold as pre-packed 250 g packets, like the snacks, so every finished product is counted in whole packets. Different pack sizes are separate products.
 ## Known gaps
 - No offline order capture with sync (stretch goal).
 - No batch numbers or expiry tracking, and no reorder alerts.
